@@ -1,0 +1,9 @@
+
+#NetBeans
+nbproject/
+build.xml
+manifest.mf
+
+#Builds
+build/
+dist/
